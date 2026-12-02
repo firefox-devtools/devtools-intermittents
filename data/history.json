@@ -5111,5 +5111,256 @@
     "patches": []
    }
   ]
+ },
+ {
+  "week": "2026-12-02",
+  "start": "2026-11-25",
+  "end": "2026-12-01",
+  "bugCount": 5,
+  "total": 137,
+  "bugs": [
+   {
+    "count": 37,
+    "id": 2097040,
+    "summary": "Intermittent devtools/client/debugger/test/mochitest/browser_dbg-reloading.js | single tracking bug",
+    "status": "NEW",
+    "resolution": "",
+    "configs": [
+     [
+      "linux2404-64-tsan",
+      37
+     ]
+    ],
+    "trees": [
+     [
+      "autoland",
+      30
+     ],
+     [
+      "mozilla-central",
+      7
+     ]
+    ],
+    "messages": [
+     [
+      "Test timed out",
+      37
+     ]
+    ],
+    "firstFailure": "2026-11-25",
+    "lastFailure": "2026-12-01",
+    "exampleLog": "https://treeherder.mozilla.org/jobs?repo=autoland&revision=221bfb2b9280863c047f2b583e38d911d3dc07bb&selectedTaskRun=DKU5DLv7R1-jYGRCZ3UEKw.0",
+    "assignee": null,
+    "needinfos": [],
+    "patches": []
+   },
+   {
+    "count": 35,
+    "id": 2011566,
+    "summary": "Frequent Linux devtools/client/inspector/test/browser_inspector_picker-page-reload.js | single tracking bug",
+    "status": "RESOLVED",
+    "resolution": "FIXED",
+    "configs": [
+     [
+      "windows11-64-25h2 debug",
+      27
+     ],
+     [
+      "linux2404-64",
+      7
+     ],
+     [
+      "macosx1500-aarch64-devedition",
+      1
+     ]
+    ],
+    "trees": [
+     [
+      "autoland",
+      17
+     ],
+     [
+      "mozilla-central",
+      11
+     ],
+     [
+      "mozilla-beta",
+      4
+     ],
+     [
+      "try",
+      2
+     ],
+     [
+      "mozilla-esr153",
+      1
+     ]
+    ],
+    "messages": [
+     [
+      "uncaught rejection: Protocol error (SecurityError): Permission denied to access property \"document\" on cross-origin object from: server0.conn0.watcher2.process11//domwalker80 (resource://devtools/server/actors/inspector/node-picker.js:393:9)",
+      22
+     ],
+     [
+      "uncaught rejection: Protocol error (SecurityError): Permission denied to access property \"document\" on cross-origin object from: server0.conn0.watcher2.process10//domwalker80 (resource://devtools/server/actors/inspector/node-picker.js:393:9)",
+      4
+     ]
+    ],
+    "firstFailure": "2026-11-25",
+    "lastFailure": "2026-12-01",
+    "exampleLog": "https://treeherder.mozilla.org/jobs?repo=autoland&revision=a8830075f7f449b2bc04f581a4e296bc911c8408&selectedTaskRun=WqN7YsyDTGqj9ylYmt7Qrg.0",
+    "assignee": "ochameau",
+    "needinfos": [],
+    "patches": [
+     "D347436"
+    ]
+   },
+   {
+    "count": 30,
+    "id": 2098507,
+    "summary": "Intermittent leakcheck large nsGlobalWindowInner | devtools/client/inspector/test/browser.toml",
+    "status": "NEW",
+    "resolution": "",
+    "configs": [
+     [
+      "linux2404-64 debug",
+      21
+     ],
+     [
+      "windows11-64-25h2 debug",
+      7
+     ],
+     [
+      "macosx1500-aarch64 debug",
+      2
+     ]
+    ],
+    "trees": [
+     [
+      "autoland",
+      18
+     ],
+     [
+      "mozilla-central",
+      11
+     ],
+     [
+      "try",
+      1
+     ]
+    ],
+    "messages": [
+     [
+      "leakcheck large nsGlobalWindowInner",
+      30
+     ]
+    ],
+    "firstFailure": "2026-11-27",
+    "lastFailure": "2026-12-01",
+    "exampleLog": "https://treeherder.mozilla.org/jobs?repo=autoland&revision=d8c1dcd70ed1232964e1cc6b7b8ef5625e94f7f5&selectedTaskRun=Nvwf03F7SJ-dfO0ICD1Xvg.0",
+    "assignee": null,
+    "needinfos": [],
+    "patches": []
+   },
+   {
+    "count": 18,
+    "id": 2095300,
+    "summary": "Intermittent [tier 2] devtools/server/tests/chrome/test_inspector-pick-color.html | single tracking bug",
+    "status": "RESOLVED",
+    "resolution": "FIXED",
+    "configs": [
+     [
+      "macosx1500-aarch64-vms",
+      16
+     ],
+     [
+      "linux2404-64",
+      2
+     ]
+    ],
+    "trees": [
+     [
+      "mozilla-beta",
+      8
+     ],
+     [
+      "autoland",
+      7
+     ],
+     [
+      "mozilla-central",
+      3
+     ]
+    ],
+    "messages": [
+     [
+      "Test timed out. - expected PASS",
+      18
+     ]
+    ],
+    "firstFailure": "2026-11-25",
+    "lastFailure": "2026-11-29",
+    "exampleLog": "https://treeherder.mozilla.org/jobs?repo=mozilla-beta&revision=dc70b5fe7928cc2825210c21a9ed2ac019662a1c&selectedTaskRun=Ch2yekipRcCYVbVCxFaPNw.0",
+    "assignee": "jdescottes",
+    "needinfos": [],
+    "patches": [
+     "D346568",
+     "D347276"
+    ]
+   },
+   {
+    "count": 17,
+    "id": 2039533,
+    "summary": "Intermittent devtools/shared/commands/target-configuration/tests/browser_target_configuration_command_color_scheme.js | single tracking bug",
+    "status": "RESOLVED",
+    "resolution": "FIXED",
+    "configs": [
+     [
+      "windows11-64-25h2",
+      11
+     ],
+     [
+      "macosx1500-aarch64",
+      4
+     ],
+     [
+      "macosx1500-aarch64-devedition",
+      2
+     ]
+    ],
+    "trees": [
+     [
+      "mozilla-central",
+      12
+     ],
+     [
+      "try",
+      4
+     ],
+     [
+      "mozilla-beta",
+      1
+     ]
+    ],
+    "messages": [
+     [
+      "The dark mode simulation was enabled in the remote iframe when it loaded after reloading - Got false, expected true",
+      14
+     ],
+     [
+      "The dark mode simulation was enabled in the remote iframe when it loaded after navigating to a new browsing context - Got false, expected true",
+      3
+     ]
+    ],
+    "firstFailure": "2026-11-25",
+    "lastFailure": "2026-11-27",
+    "exampleLog": "https://treeherder.mozilla.org/jobs?repo=mozilla-central&revision=c280389dae9282abdfaf4f094745bcc57530d73e&selectedTaskRun=euXAdEOsQvagFuDdgGC4rw.0",
+    "assignee": "jdescottes",
+    "needinfos": [],
+    "patches": [
+     "D346614"
+    ]
+   }
+  ]
  }
 ]
