@@ -1,10 +1,15 @@
 ## 2026-12-02
 
 - [ ] 2097040
+  - Same test as 2087049, this is the pre-existing timeout issue (lower volume but still frequent)
 - [ ] 2011566
+  - Fixed now, patch just landed
 - [ ] 2098507
+  - new, inspector test suite leak on debug
 - [ ] 2095300
+  - Fixed, just leftover failures 
 - [ ] 2039533
+  - Fixed, just leftover failures 
 
 ## 2026-11-25
 
